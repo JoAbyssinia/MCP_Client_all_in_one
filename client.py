@@ -46,8 +46,6 @@ class MCPClient:
 
       Args:
          server_script_path: Path to the server script (.py, .js, .jar, or docker image)
-
-      Author: Yohannes Yimam
       """
       is_python = server_script_path.endswith('.py')
       is_js = server_script_path.endswith('.js')
